@@ -648,7 +648,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
    Name="Unresolved Mention"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -1028,7 +1028,7 @@ ol
 ul
 	{margin-bottom:0in;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
