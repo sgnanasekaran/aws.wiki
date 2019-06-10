@@ -1,10 +1,3 @@
-I want to share my experience on how I cleared the AWS Solution Architect – Associate in 60 days. 
-
-Little background about me, I am an IT professional with 20+ years of experience and I have built lot of large-scale enterprise applications which are highly scalable with milli-second response time.  I didn’t had knowledge on AWS or any other cloud vendors like Azure before.  My company was using cloud provider but it was offered as PaaS to the application development team so you never got to learn the underlying backbone. Also, I am not a Dev Ops engineer but I had high level knowledge on Chef, Drone and Docker. 
-
-It all started that I want to change my job and I thought AWS will help me and it did. Actually, I was not looking for AWS job but want to become Director and it helped me to get my dream job. Certification will teach you how to build highly scalable, available and fault tolerant system at global scale which will help you to clear technical interview easily.
-
-
 Listing down the study material and practice exams which could help you to clear the exams successfully.
 
 1)	Pluralsight – AWS Certified Solutions Architect – Associate by Elias Khnaser . Pluralsight gives 10 days free trial and you can utilize that to complete the course.
